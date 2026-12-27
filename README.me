@@ -1,0 +1,83 @@
+SWYNEX VLSI DESIGN INTERNSHIP – TASK 4
+
+Project Title
+
+Digital Controller – Timing and Results Documentation
+
+1. Objective
+
+To document the timing observations and simulation results of the digital controller using Verilog HDL and Xilinx Vivado.
+
+2. Project Description
+
+The digital controller is a combinational logic circuit with four inputs and one output.
+
+Inputs:
+
+- reset
+- enable
+- input_a
+- input_b
+
+Output:
+
+- controller_out
+
+3. Logic Equation
+
+controller_out = (~reset) & enable & input_a & input_b
+
+4. Tools Used
+
+- Xilinx Vivado
+- Verilog HDL
+- Notepad
+
+5. Timing Configuration
+
+- Testbench delay: 10 simulation time units.
+- Total test cases: 16.
+- Each test case is applied and checked after the specified delay.
+- No clock signal is used.
+
+6. Simulation Results
+
+Parameter| Result
+Total test cases| 16
+Passed cases| 16
+Failed cases| 0
+
+All 16 test cases produced the expected outputs.
+
+7. Timing Observations
+
+The testbench applies each input combination for 10 simulation time units.
+
+The output becomes HIGH only when:
+
+- reset = 0
+- enable = 1
+- input_a = 1
+- input_b = 1
+
+For all other input combinations, the output remains LOW.
+
+8. Assumptions and Limitations
+
+1. The supplied practice data is used for validation.
+2. Each test case uses a 10-time-unit testbench interval.
+3. The controller uses combinational logic.
+4. No physical propagation delay or hardware measurement was performed.
+5. Results are based on behavioral simulation in Vivado.
+
+9. Deliverables
+
+- Digital controller Verilog design.
+- Verilog testbench.
+- Timing observation table.
+- Simulation waveform screenshot.
+- Simulation results screenshot.
+
+10. Conclusion
+
+The digital controller was successfully simulated and its timing behaviour and results were documented using Xilinx Vivado. All 16 test cases passed validation.
